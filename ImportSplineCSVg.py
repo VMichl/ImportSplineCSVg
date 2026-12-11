@@ -1,4 +1,4 @@
-#Author-Autodesk Inc. + ARKANCE (2024)
+#Author-Autodesk Inc. + V.Michl (2026)
 #Description-Import spline from csv file, globalized, multiple, 2D
 
 import adsk.core, adsk.fusion, traceback
