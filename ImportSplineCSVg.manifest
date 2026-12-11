@@ -1,7 +1,7 @@
 {
 	"autodeskProduct":	"Fusion360",
 	"type":	"script",
-	"author":	"Autodesk + ARKANCE",
+	"author":	"Autodesk + V.Michl",
 	"description":	{
 		"Import spline multiple, globalized, 2D":	""
 	},
